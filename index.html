@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Student Profile Form</title>
+
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      text-align: center;
+    }
+    h1 {
+      margin-top: 20px;
+    }
+    input {
+      padding: 6px;
+      font-size: 16px;
+      width: 200px;
+      margin-bottom: 10px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    #output {
+      margin: 20px auto;
+      width: fit-content;
+    }
+  </style>
+</head>
+<body>
+  <h1>Student Profile Form</h1>
+
+  <label for="name">Name:</label><br>
+  <input type="text" id="name"><br>
+
+  <label for="age">Age:</label><br>
+  <input type="number" id="age"><br>
+
+  <label for="school">School:</label><br>
+  <input type="text" id="school"><br>
+
+  <button id="generate-btn">Generate Message</button>
+
+
+  <div id="output"></div>
+
+
+  <script type="py" src="main.py"></script>
+</body>
+</html>
